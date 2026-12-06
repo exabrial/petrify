@@ -1,6 +1,6 @@
 # Contributing to Petrify
 
-Contributions are welcome! Whether it's a bug fix, new feature, documentation improvement, or test case; the help is always appeciated!
+Contributions are welcome! Whether it's a bug fix, new feature, documentation improvement, or test case; the help is always appreciated!
 
 ## How to contribute
 
